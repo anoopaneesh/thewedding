@@ -19,9 +19,10 @@ body {
   min-height: 100vh;
   font-family: "Cormorant Garamond", Georgia, serif;
   color: var(--text);
-  background: var(--cream);
+  background: linear-gradient(165deg, var(--cream) 0%, #f5f0ea 40%, #f0ebe5 100%);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
 }
 
 #root {

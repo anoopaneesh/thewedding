@@ -4,6 +4,7 @@ import Button from "../atoms/Button";
 export default function Kalyanam() {
   return (
     <div className="relative">
+      <FlowerDecoration className="top-0 left-0" />
       <FlowerDecoration className="top-0 right-0 scale-x-[-1]" />
 
       <h1 className="text-3xl sm:text-4xl font-medium text-center text-[var(--text)]">Wedding (Kalyanam)</h1>
@@ -22,7 +23,9 @@ export default function Kalyanam() {
         </div>
       </section>
 
-      <section className="mt-14 pt-10 border-t border-[var(--beige)]">
+      <section className="mt-14 pt-10 border-t border-[var(--beige)] relative">
+        <FlowerDecoration className="absolute top-6 left-6" size={36} />
+        <FlowerDecoration className="absolute top-6 right-6 scale-x-[-1]" size={36} />
         <div className="bg-[var(--beige)]/40 rounded-2xl p-8 text-center">
           <p className="text-sm uppercase tracking-wider text-[var(--text-muted)]">Reception</p>
           <h2 className="text-2xl font-medium text-[var(--text)] mt-2">You are cordially invited to the reception</h2>
@@ -36,6 +39,7 @@ export default function Kalyanam() {
       </section>
 
       <FlowerDecoration className="bottom-0 left-0 mt-12" size={40} />
+      <FlowerDecoration className="bottom-0 right-0 scale-x-[-1] mt-12" size={40} />
     </div>
   );
 }
