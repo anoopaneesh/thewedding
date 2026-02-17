@@ -27,7 +27,8 @@ function GallerySection({ title, images }: { title: string; images: string[] }) 
         {images.map((src, i) => (
           <div
             key={i}
-            className="aspect-[4/3] rounded-xl overflow-hidden border border-[var(--beige)] bg-[var(--warm-white)]"
+            className="aspect-[4/3] rounded-xl overflow-hidden border border-[var(--beige)] bg-[var(--warm-white)] animate-fade-in-up transition-transform duration-300 hover:scale-[1.02]"
+            style={{ animationDelay: `${0.1 * (i % 3)}s` }}
           >
             <img
               src={src}
@@ -48,7 +49,7 @@ export default function Gallery() {
       <FlowerDecoration className="top-0 left-0" />
       <FlowerDecoration className="top-0 right-0 scale-x-[-1]" />
 
-      <h1 className="text-3xl sm:text-4xl font-medium text-center text-[var(--text)] mb-10">Gallery</h1>
+      <h1 className="text-3xl sm:text-4xl font-medium text-center text-[var(--text)] mb-10 animate-fade-in-up">Gallery</h1>
 
       <GallerySection title="Save the date" images={SAVE_THE_DATE_IMAGES} />
       <div className="flex justify-center my-6">

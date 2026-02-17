@@ -28,17 +28,17 @@ export default function Home() {
       <FlowerDecoration className="top-0 left-0" />
       <FlowerDecoration className="top-0 right-0 scale-x-[-1]" />
 
-      <p className="text-sm uppercase tracking-[0.3em] text-[var(--text-muted)] mt-4">Together with their families</p>
-      <h1 className="text-4xl sm:text-5xl font-medium text-[var(--text)] mt-2 tracking-tight">
+      <p className="text-sm uppercase tracking-[0.3em] text-[var(--text-muted)] mt-4 animate-fade-in-up">Together with their families</p>
+      <h1 className="font-italianno text-4xl sm:text-5xl font-medium text-[var(--text)] mt-2 tracking-tight animate-fade-in-up animate-delay-100">
         Abhishek
       </h1>
-      <p className="text-2xl sm:text-3xl text-[var(--flower)] font-medium mt-1">&</p>
-      <h1 className="text-4xl sm:text-5xl font-medium text-[var(--text)] mt-1 tracking-tight">
+      <p className="text-2xl sm:text-3xl text-[var(--flower)] font-medium mt-1 animate-fade-in-up animate-delay-200">&</p>
+      <h1 className="font-italianno text-4xl sm:text-5xl font-medium text-[var(--text)] mt-1 tracking-tight animate-fade-in-up animate-delay-300">
         Kajal
       </h1>
-      <p className="text-[var(--text-muted)] mt-6 text-lg">request the pleasure of your company at their wedding</p>
+      <p className="text-[var(--text-muted)] mt-6 text-lg animate-fade-in-up animate-delay-400">request the pleasure of your company at their wedding</p>
 
-      <section className="mt-12 py-8 px-6 relative">
+      <section className="mt-12 py-8 px-6 relative animate-fade-in-up animate-delay-500">
         <FlowerDecoration className="absolute top-4 left-4" size={32} />
         <FlowerDecoration className="absolute top-4 right-4 scale-x-[-1]" size={32} />
         <p className="text-sm uppercase tracking-wider text-[var(--text-muted)]">Countdown to the wedding</p>
@@ -46,10 +46,10 @@ export default function Home() {
       </section>
 
       <section className="mt-14 space-y-0 text-center relative w-screen left-1/2 -translate-x-1/2 sm:w-full sm:left-auto sm:translate-x-0">
-        {SECTIONS.map(({ to, title, quote, label, backgroundImage }) => (
+        {SECTIONS.map(({ to, title, quote, label, backgroundImage }, i) => (
           <article
             key={to}
-            className="relative py-10 px-6 sm:px-10 bg-cover bg-center overflow-hidden min-h-[200px] flex flex-col justify-center w-full"
+            className={`relative py-10 px-6 sm:px-10 bg-cover bg-center overflow-hidden min-h-[200px] flex flex-col justify-center w-full animate-fade-in-up ${i === 0 ? "animate-delay-600" : "animate-delay-700"}`}
             style={{ backgroundImage: `url(${backgroundImage})` }}
           >
             <div className="absolute inset-0 bg-[var(--cream)]/80" aria-hidden />
