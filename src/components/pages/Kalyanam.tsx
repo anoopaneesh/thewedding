@@ -7,10 +7,10 @@ export default function Kalyanam() {
       <FlowerDecoration className="top-0 left-0" />
       <FlowerDecoration className="top-0 right-0 scale-x-[-1]" />
 
-      <h1 className="text-3xl sm:text-4xl font-medium text-center text-[var(--text)]">Wedding (Kalyanam)</h1>
-      <p className="text-center text-[var(--text-muted)] mt-2">We invite you to celebrate with us</p>
+      <h1 className="text-3xl sm:text-4xl font-medium text-center text-[var(--text)] animate-fade-in-up">Wedding (Kalyanam)</h1>
+      <p className="text-center text-[var(--text-muted)] mt-2 animate-fade-in-up animate-delay-100">We invite you to celebrate with us</p>
 
-      <section className="mt-10 max-w-xl mx-auto space-y-6 text-center">
+      <section className="mt-10 max-w-xl mx-auto space-y-6 text-center animate-fade-in-up animate-delay-200">
         <div className="bg-[var(--warm-white)] rounded-2xl border border-[var(--beige)] p-6">
           <p className="text-sm uppercase tracking-wider text-[var(--text-muted)]">Date & Time</p>
           <p className="text-xl text-[var(--text)] mt-2">Saturday, 15 June 2025</p>
