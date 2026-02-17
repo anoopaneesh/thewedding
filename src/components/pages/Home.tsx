@@ -7,13 +7,6 @@ const WEDDING_DATE = "2026-05-08T10:00:00";
 
 const SECTIONS = [
   {
-    to: "/our-story",
-    title: "Our Story",
-    quote: "Every love story is beautiful, but ours is our favourite.",
-    label: "Read our story",
-    backgroundImage: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=80",
-  },
-  {
     to: "/marriage",
     title: "Marriage",
     quote: "Two souls with but a single thought, two hearts that beat as one.",
@@ -45,7 +38,7 @@ export default function Home() {
       </h1>
       <p className="text-[var(--text-muted)] mt-6 text-lg">request the pleasure of your company at their wedding</p>
 
-      <section className="mt-12 py-8 px-6 bg-[var(--warm-white)] rounded-2xl border border-[var(--beige)] relative">
+      <section className="mt-12 py-8 px-6 relative">
         <FlowerDecoration className="absolute top-4 left-4" size={32} />
         <FlowerDecoration className="absolute top-4 right-4 scale-x-[-1]" size={32} />
         <p className="text-sm uppercase tracking-wider text-[var(--text-muted)]">Countdown to the wedding</p>
@@ -56,7 +49,7 @@ export default function Home() {
         {SECTIONS.map(({ to, title, quote, label, backgroundImage }) => (
           <article
             key={to}
-            className="relative py-10 px-6 sm:px-10 bg-cover bg-center overflow-hidden min-h-[200px] flex flex-col justify-center sm:rounded-xl w-full"
+            className="relative py-10 px-6 sm:px-10 bg-cover bg-center overflow-hidden min-h-[200px] flex flex-col justify-center w-full"
             style={{ backgroundImage: `url(${backgroundImage})` }}
           >
             <div className="absolute inset-0 bg-[var(--cream)]/80" aria-hidden />
