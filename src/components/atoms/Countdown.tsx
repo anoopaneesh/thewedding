@@ -43,7 +43,7 @@ export default function Countdown({ targetDate }: Props) {
     <div className="flex justify-center gap-4 sm:gap-6 flex-wrap">
       {units.map(({ value, label }) => (
         <div key={label} className="text-center">
-          <div className="text-2xl sm:text-3xl font-medium text-[var(--text)] tabular-nums min-w-[3rem]">
+          <div className="text-2xl sm:text-3xl font-date mt-5 mb-3 font-medium text-[var(--text)] tabular-nums min-w-[3rem]">
             {String(value).padStart(2, "0")}
           </div>
           <div className="text-xs sm:text-sm text-[var(--text-muted)] uppercase tracking-wider mt-1">{label}</div>
