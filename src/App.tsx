@@ -7,10 +7,10 @@ function App() {
   return (
     <Routes>
       <Route element={<Layout />}>
-        <Route path="/" element={<Home />} />
         <Route path="/directions" element={<Direction />} />
-        <Route path="/gallery" element={<Gallery />} />
-        <Route path="*" element={<Navigate to="/" replace />} />
+        <Route path="*" element={<Navigate to="/directions" replace />} />
+        {/* <Route path="/" element={<Home />} /> */}
+        {/* <Route path="/gallery" element={<Gallery />} /> */}
       </Route>
     </Routes>
   );
