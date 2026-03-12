@@ -13,12 +13,12 @@ export default function VenueCard({ venue, onSelect }: Props) {
       className="w-full text-left bg-[var(--warm-white)] rounded-2xl border border-[var(--beige)] p-6 hover:border-[var(--accent)] transition-colors"
     >
       <p className="text-sm uppercase tracking-wider text-[var(--text-muted)]">{venue.name}</p>
-      <p className="text-xl font-medium text-[var(--text)] mt-2">{venue.label}</p>
       <p className="text-[var(--text-muted)] mt-1 text-sm">
-        {venue.date} · {venue.time}
+        <span className="font-bold">{venue.date}</span> · {venue.time}
       </p>
+      <p className="text-xl font-medium text-[var(--text)] mt-2">{venue.label}</p>
       <p className="text-[var(--text-muted)] mt-1 text-sm">{venue.address}</p>
-      <p className="text-[var(--flower)] text-sm mt-3">View map & directions →</p>
+      <p className="text-[var(--flower)] text-sm font-medium mt-3">View map & directions →</p>
     </button>
   );
 }

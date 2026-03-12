@@ -21,9 +21,9 @@ export default function Direction() {
       <FlowerDecoration className="top-0 right-0 scale-x-[-1]" />
 
       <h1 className="text-2xl sm:text-3xl font-medium text-center text-[var(--text)]">
-        Locations
+        {venueKey ? "Location" : "Locations"}
       </h1>
-      <p className="text-center text-[var(--text-muted)] mt-2 mb-8">Reception venues</p>
+      <p className="text-center text-[var(--text-muted)] mt-2 mb-8">{venueKey ? (VENUES[venueKey].name + " · " + VENUES[venueKey].label) : "Reception venues"}</p>
 
       {venueKey ? (
         <VenueMap venueKey={venueKey} venue={VENUES[venueKey]} />

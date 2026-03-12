@@ -1,4 +1,5 @@
 import FlowerDecoration from "../atoms/FlowerDecoration";
+import Button from "../atoms/Button";
 import { HeroSection, WeddingDateBlock, CountdownSection, SectionCard } from "../home";
 import { HOME_SECTIONS } from "../../constants/site";
 
@@ -12,6 +13,31 @@ export default function Home() {
       <WeddingDateBlock />
 
       <CountdownSection />
+
+      <section className="mt-14 max-w-xl mx-auto space-y-6 px-4 text-center font-sans">
+        <div className="bg-[var(--warm-white)] rounded-2xl border border-[var(--beige)] p-6 z-10 relative">
+          <p className="text-sm uppercase tracking-wider text-[var(--text-muted)]">Date & Time</p>
+          <p className="text-xl font-medium text-[var(--text)] mt-2">Friday, 08 May 2026</p>
+          <p className="text-[var(--text)] mt-1">7:30 AM to 8:30 AM</p>
+        </div>
+        <div className="bg-[var(--warm-white)] rounded-2xl border border-[var(--beige)] p-6 z-10 relative">
+          <p className="text-sm uppercase tracking-wider text-[var(--text-muted)]">Venue</p>
+          <p className="text-xl font-medium text-[var(--text)] mt-2">Guruvayur Temple</p>
+          <p className="text-[var(--text-muted)] mt-1">Guruvayur, Kerala</p>
+        </div>
+      </section>
+
+      <section className="mt-14 pt-10 border-t border-[var(--beige)] relative px-4 max-w-xl mx-auto font-sans">
+        <FlowerDecoration className="absolute top-6 left-6" size={36} />
+        <FlowerDecoration className="absolute top-6 right-6 scale-x-[-1]" size={36} />
+        <div className="bg-[var(--beige)]/40 rounded-2xl p-8 text-center relative z-10">
+          <p className="text-sm uppercase tracking-wider text-[var(--text-muted)]">Reception</p>
+          <h2 className="text-2xl font-medium text-[var(--text)] mt-2">Join us for the reception</h2>
+          <Button to="/directions" variant="outline" className="mt-6 font-sans">
+            View Venues & Directions
+          </Button>
+        </div>
+      </section>
 
       <section className="mt-14 space-y-0 text-center relative w-screen left-1/2 -translate-x-1/2 sm:w-full sm:left-auto sm:translate-x-0">
         {HOME_SECTIONS.map((section) => (

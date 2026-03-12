@@ -14,14 +14,11 @@ export default function VenueMap({ venueKey, venue }: Props) {
 
   return (
     <>
-      <h2 className="text-xl font-medium text-[var(--text)] text-center">
-        {venue.name} · {venue.label}
-      </h2>
-      <p className="text-center text-[var(--text-muted)] mt-2">
+      <p className="text-center text-[var(--text-muted)] text-3xl font-bold">{venue.venueName}</p>
+      <p className="text-center text-[var(--text-muted)] mt-1 mb-2">{venue.address}</p>
+      <p className="text-center font-medium text-[var(--text-muted)] mt-2 mb-6">
         {venue.date} · {venue.time}
       </p>
-      <p className="text-center text-[var(--text-muted)] mt-1 mb-6">{venue.address}</p>
-
       <div className="flex justify-center mb-6">
         <Button href={venue.directionsUrl} variant="outline">
           Get directions
@@ -55,11 +52,11 @@ export default function VenueMap({ venueKey, venue }: Props) {
         for directions.
       </p>
 
-      <div className="text-center mt-8">
+      {/* <div className="text-center mt-8">
         <Button to={`/directions?${LOCATION_PARAM}=${otherKey}`} variant="outline">
           View other venue ({otherVenue.label})
         </Button>
-      </div>
+      </div> */}
     </>
   );
 }
