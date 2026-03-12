@@ -2,12 +2,22 @@
 
 :root {
   --cream: #faf8f5;
-  --beige: #e8e0d5;
-  --warm-white: #fffefb;
-  --text: #1f1d1b;
-  --text-muted: #4a4541;
-  --accent: #b8a99a;
-  --flower: #d4c4b0;
+  --dark-bg: #282f2f;
+  --darker-bg: #1f2525;
+  --warm-white: rgba(255, 255, 255, 0.05);
+  /* For glass cards */
+  --text: #ffffff;
+  --text-muted: #a6afaf;
+  --accent: #d2a450;
+  /* Gold */
+  --accent-light: #e6c581;
+  --accent-dark: #b07f32;
+  --flower: #9caaa0;
+  /* Muted green for floral elements */
+
+  --card-bg: rgba(43, 50, 50, 0.6);
+  --card-border: rgba(210, 164, 80, 0.3);
+  /* Transparent gold */
 }
 
 * {
@@ -19,7 +29,8 @@ body {
   min-height: 100vh;
   font-family: "Cormorant Garamond", Georgia, serif;
   color: var(--text);
-  background: linear-gradient(165deg, var(--cream) 0%, #f5f0ea 40%, #f0ebe5 100%);
+  background: var(--dark-bg);
+  background-image: linear-gradient(180deg, var(--dark-bg) 0%, var(--darker-bg) 100%);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
@@ -29,8 +40,8 @@ body {
   min-height: 100vh;
   max-width: 720px;
   margin: 0 auto;
-  background: #fff;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  background: transparent;
+  box-shadow: none;
 }
 
 @media (max-width: 767px) {

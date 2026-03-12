@@ -12,9 +12,9 @@ export default function Button({ children, to, href, variant = "primary", classN
   const base =
     "inline-flex items-center justify-center px-6 py-2.5 rounded-full font-medium transition-all duration-200";
   const variants = {
-    primary: "bg-[var(--text)] text-[var(--cream)] hover:bg-[var(--text-muted)]",
-    outline: "border border-[var(--text)] text-[var(--text)] hover:bg-[var(--beige)]",
-    ghost: "text-[var(--text)] hover:bg-[var(--beige)]",
+    primary: "bg-[var(--accent)] text-[#1a1f1f] hover:bg-[var(--accent-light)]",
+    outline: "border border-[var(--accent)] text-[var(--accent)] hover:bg-[var(--card-bg)]",
+    ghost: "text-[var(--text)] hover:bg-[var(--card-bg)]",
   };
   const styles = `${base} ${variants[variant]} ${className}`;
 

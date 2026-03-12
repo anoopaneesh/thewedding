@@ -5,6 +5,7 @@ export const LOCATION_PARAM = "location";
 export type Venue = {
   name: string;
   label: string;
+  venueName: string;
   address: string;
   date: string;
   time: string;
@@ -16,7 +17,8 @@ export const VENUES: Record<VenueKey, Venue> = {
   clt: {
     name: "Groom's Reception",
     label: "Kozhikode",
-    address: "Snehanjali Community Hall, Kozhikode",
+    venueName: "Snehanjali Community Hall",
+    address: "Kallai Rd, Near Jayalakshmi, Palayam, Kozhikode",
     date: "May 10",
     time: "5:30 PM to 9:30 PM",
     mapEmbedUrl:
@@ -26,7 +28,8 @@ export const VENUES: Record<VenueKey, Venue> = {
   ekm: {
     name: "Bride's Reception",
     label: "Angamaly",
-    address: "Rainbow Auditorium, Angamaly",
+    venueName: "Rainbow Auditorium",
+    address: "Elavoor Rd, Elavoor, Angamaly",
     date: "May 11",
     time: "6:00 PM to 10:00 PM",
     mapEmbedUrl:

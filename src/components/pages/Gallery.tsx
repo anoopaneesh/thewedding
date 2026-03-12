@@ -8,7 +8,7 @@ export default function Gallery() {
       <FlowerDecoration className="top-0 left-0" />
       <FlowerDecoration className="top-0 right-0 scale-x-[-1]" />
 
-      <h1 className="text-3xl sm:text-4xl font-medium text-center text-[var(--text)] mb-10">
+      <h1 className="text-6xl sm:text-7xl font-script text-center text-[var(--text)] mb-10 drop-shadow-md">
         Gallery
       </h1>
 

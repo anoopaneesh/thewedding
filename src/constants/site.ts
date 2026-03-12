@@ -1,18 +1,11 @@
 /** Wedding date for countdown (ISO string) */
-export const WEDDING_DATE = "2026-05-08T10:00:00";
+export const WEDDING_DATE = "2026-05-08T07:30:00";
 
 /** Display date on home page */
-export const WEDDING_DATE_DISPLAY = "08.05.2026";
+export const WEDDING_DATE_DISPLAY = "08/05/2026";
 
-/** Home page section cards (Marriage, Gallery) */
+/** Home page section cards (Gallery) */
 export const HOME_SECTIONS = [
-  {
-    to: "/marriage",
-    title: "Marriage",
-    quote: "Two souls with but a single thought, two hearts that beat as one.",
-    label: "Wedding details",
-    backgroundImage: "https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80",
-  },
   {
     to: "/gallery",
     title: "Gallery",
@@ -25,7 +18,6 @@ export const HOME_SECTIONS = [
 /** Main navigation links */
 export const NAV_LINKS = [
   { to: "/", label: "Home" },
-  { to: "/marriage", label: "Marriage" },
   { to: "/gallery", label: "Gallery" },
   { to: "/directions", label: "Directions" },
 ] as const;
