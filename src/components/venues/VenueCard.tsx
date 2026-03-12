@@ -17,7 +17,7 @@ export default function VenueCard({ venue, onSelect }: Props) {
       variants={itemVariants}
       type="button"
       onClick={onSelect}
-      className="w-full text-left transition-all duration-500  bg-[var(--card-bg)] rounded-3xl border border-[var(--card-border)] p-6 hover:border-[var(--accent)]  shadow-xl backdrop-blur-sm"
+      className="w-full text-left transition-colors duration-500 bg-[var(--card-bg)] rounded-3xl border border-[var(--card-border)] p-6 hover:border-[var(--accent)] shadow-xl backdrop-blur-sm"
     >
       <p className="text-sm uppercase tracking-wider text-[var(--accent-light)]">{venue.name}</p>
       <p className="text-[var(--text-muted)] mt-1 text-sm">

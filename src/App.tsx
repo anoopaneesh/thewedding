@@ -1,8 +1,8 @@
 import { Route, Routes, Navigate } from "react-router-dom";
 import Layout from "./components/layout/Layout";
-import Home from "./components/pages/Home";
+// import Home from "./components/pages/Home";
 import Direction from "./components/pages/Direction";
-import Gallery from "./components/pages/Gallery";
+// import Gallery from "./components/pages/Gallery";
 function App() {
   return (
     <Routes>
