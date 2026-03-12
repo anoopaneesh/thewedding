@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import type { Venue } from "../../constants/venues";
 
 type Props = {
@@ -5,9 +6,15 @@ type Props = {
   onSelect: () => void;
 };
 
+const itemVariants = {
+  hidden: { opacity: 0, y: 20 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.6 } }
+};
+
 export default function VenueCard({ venue, onSelect }: Props) {
   return (
-    <button
+    <motion.button
+      variants={itemVariants}
       type="button"
       onClick={onSelect}
       className="w-full text-left transition-all duration-500  bg-[var(--card-bg)] rounded-3xl border border-[var(--card-border)] p-6 hover:border-[var(--accent)]  shadow-xl backdrop-blur-sm"
@@ -24,6 +31,6 @@ export default function VenueCard({ venue, onSelect }: Props) {
           View Location
         </span>
       </div>
-    </button>
+    </motion.button>
   );
 }
