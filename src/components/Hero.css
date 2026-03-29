@@ -1,0 +1,62 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  text-align: center;
+}
+
+.hero-background {
+  position: absolute;
+  top: -20%;
+  left: 0;
+  width: 100%;
+  height: 140%;
+  /* High-quality dummy image of a couple in traditional Kerala attire from Unsplash */
+  background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1583939003579-730e3918a45a?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: var(--color-cream);
+  padding: var(--spacing-md);
+}
+
+.hero-title {
+  font-size: 5rem;
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-gold-light);
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: var(--spacing-sm);
+  color: #fff;
+}
+
+.hero-date {
+  font-size: 1.5rem;
+  font-family: var(--font-serif);
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+  .hero-date {
+    font-size: 1.2rem;
+  }
+}

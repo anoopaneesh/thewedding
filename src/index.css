@@ -1,91 +1,76 @@
-@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
 
 :root {
-  --cream: #faf8f5;
-  --dark-bg: #282f2f;
-  --darker-bg: #1f2525;
-  --warm-white: rgba(255, 255, 255, 0.05);
-  /* For glass cards */
-  --text: #ffffff;
-  --text-muted: #a6afaf;
-  --accent: #d2a450;
-  /* Gold */
-  --accent-light: #e6c581;
-  --accent-dark: #b07f32;
-  --flower: #9caaa0;
-  /* Muted green for floral elements */
+  --color-cream: #fdfbf7;
+  --color-gold: #d4af37;
+  --color-gold-light: #e5d3ab;
+  --color-sage: #8b9a8b;
+  --color-sage-light: #a2b59f;
+  --color-text-dark: #2c2a26;
+  --color-text-light: #fdfbf7;
 
-  --card-bg: rgba(43, 50, 50, 0.6);
-  --card-border: rgba(210, 164, 80, 0.3);
-  /* Transparent gold */
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Outfit', sans-serif;
+  
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 4rem;
+  --spacing-xxl: 8rem;
 }
 
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  margin: 0;
-  min-height: 100vh;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  color: var(--text);
-  background: var(--dark-bg);
-  background-image: linear-gradient(180deg, var(--dark-bg) 0%, var(--darker-bg) 100%);
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-text-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
 }
 
-#root {
-  min-height: 100vh;
-  max-width: 720px;
-  margin: 0 auto;
-  background: transparent;
-  box-shadow: none;
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  margin-bottom: var(--spacing-md);
+  color: var(--color-gold);
 }
 
-@media (max-width: 767px) {
-  #root {
-    box-shadow: none;
-  }
+p {
+  margin-bottom: var(--spacing-md);
 }
 
 a {
-  color: var(--text);
+  color: inherit;
   text-decoration: none;
 }
 
-a:hover {
-  color: var(--text-muted);
+/* Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
 }
 
-/* Minimal flower corner decoration */
-.flower-corner {
-  position: absolute;
-  width: 48px;
-  height: 48px;
-  opacity: 0.35;
-  pointer-events: none;
+.text-center { text-align: center; }
+.text-gold { color: var(--color-gold); }
+.text-sage { color: var(--color-sage); }
+.bg-cream { background-color: var(--color-cream); }
+.bg-sage { background-color: var(--color-sage); color: var(--color-text-light); }
+
+.section-padding {
+  padding: var(--spacing-xxl) 0;
 }
 
-.flower-corner svg {
-  width: 100%;
-  height: 100%;
-}
-
-.font-italianno {
-  font-family: "Italianno", cursive;
-}
-
-.font-script {
-  font-family: "Great Vibes", cursive;
-}
-
-.font-date {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 200;
-}
-
-.font-body {
-  font-family: "Cormorant Garamond", Georgia, serif;
+/* Specific to mobile */
+@media (max-width: 768px) {
+  .section-padding {
+    padding: var(--spacing-xl) 0;
+  }
 }

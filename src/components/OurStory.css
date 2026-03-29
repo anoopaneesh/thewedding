@@ -1,0 +1,141 @@
+.story-section {
+  position: relative;
+  background-color: var(--color-cream);
+  overflow: hidden;
+}
+
+.binary-watermark {
+  position: absolute;
+  top: 10%;
+  left: -5%;
+  font-family: monospace;
+  font-size: 3rem;
+  line-height: 1.5;
+  color: var(--color-sage);
+  opacity: 0.04;
+  white-space: nowrap;
+  transform: rotate(-15deg);
+  pointer-events: none;
+  z-index: 0;
+  user-select: none;
+}
+
+.subtitle {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.9rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.story-intro {
+  max-width: 600px;
+  margin: 0 auto var(--spacing-xl);
+  color: var(--color-text-dark);
+  opacity: 0.8;
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--spacing-xl) 0;
+  z-index: 1;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: rgba(212, 175, 55, 0.3);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  position: relative;
+  width: 50%;
+  padding: 0 var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.timeline-item.left {
+  left: 0;
+  text-align: right;
+}
+
+.timeline-item.right {
+  left: 50%;
+  text-align: left;
+}
+
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background-color: var(--color-gold);
+  border-radius: 50%;
+  top: 10px;
+  box-shadow: 0 0 0 4px var(--color-cream), 0 0 0 8px rgba(212, 175, 55, 0.2);
+}
+
+.timeline-item.left::after {
+  right: -8px;
+}
+
+.timeline-item.right::after {
+  left: -8px;
+}
+
+.timeline-content {
+  background-color: #fff;
+  padding: var(--spacing-lg);
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.02);
+  transition: transform 0.3s ease;
+}
+
+.timeline-content:hover {
+  transform: translateY(-5px);
+}
+
+.timeline-year {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+  padding-bottom: var(--spacing-sm);
+  border-bottom: 2px solid var(--color-sage-light);
+}
+
+.timeline-title {
+  margin-bottom: var(--spacing-sm);
+  font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .timeline::before {
+    left: 20px;
+  }
+  .timeline-item {
+    width: 100%;
+    left: 0 !important;
+    text-align: left;
+    padding-left: 50px;
+    padding-right: 0;
+  }
+  .timeline-item.left::after,
+  .timeline-item.right::after {
+    left: 12px;
+  }
+  
+  .binary-watermark {
+    font-size: 1.5rem;
+    left: -10%;
+  }
+}
